@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Minimalist Desk Lamp",
+    "price": 450000,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c"
+  },
+  {
+    "id": "2",
+    "title": "Mechanical Keyboard",
+    "price": 980000,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "id": "3",
+    "title": "Indoor Plant Pot",
+    "price": 275000,
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+  },
+  {
+    "id": "4",
+    "title": "Aesthetic Backpack",
+    "price": 620000,
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  {
+    "id": "5",
+    "title": "Smart Watch",
+    "price": 2100000,
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552"
+  },
+  {
+    "id": "6",
+    "title": "Ceramic Coffee Mug",
+    "price": 120000,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d"
+  }
+]
